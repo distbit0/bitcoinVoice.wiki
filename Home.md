@@ -11,3 +11,5 @@ bitcoinunlimited.slack.comI made the gui_top_public_labels branch which seems li
 alexpimania says: How coincidental! It is great to see that there is someone else who thinks Bitcoin would benefit from such a trust-less voting system!
 
 marlengit says: Have you uploaded your latest code?
+
+alexpimania says: Yes all the code is 100% latest.
