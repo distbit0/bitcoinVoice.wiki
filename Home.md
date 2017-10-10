@@ -1,8 +1,5 @@
 Welcome to the bitcoinVoice wiki!
 
-I just noticed I can't invite you to slack so GO HERE to chat
-https://riot.im/app/#/room/!MlqPLjfxQzIdWCsNGJ:matrix.org
-
 marlengit says: 
 
 Hi Alexpimania. I'm glad your interested in public labels. 
